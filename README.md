@@ -11,8 +11,9 @@ Written from scratch with synthetic data to show how I design and test Salesforc
 | Repository | What it shows |
 | --- | --- |
 | [salesforce-agentforce-fsc-actions](https://github.com/jamiethomas552/salesforce-agentforce-fsc-actions) | Agentforce custom actions (Invocable Apex) on the Financial Services Cloud data model: user-mode access, input allow-lists, data masking, agent topic design |
-
-More projects (REST integration patterns, a Lightning Web Component with Jest tests, and a trigger framework for Service Cloud routing) are being added.
+| [salesforce-rest-integration-patterns](https://github.com/jamiethomas552/salesforce-rest-integration-patterns) | Inbound Apex REST API, outbound callouts via Named Credentials, Queueable retry with back-off, integration logging |
+| [salesforce-lwc-opportunity-pipeline](https://github.com/jamiethomas552/salesforce-lwc-opportunity-pipeline) | Lightning Web Component + cacheable Apex controller, Jest tests in CI, secure dynamic SOQL |
+| [salesforce-case-routing-service](https://github.com/jamiethomas552/salesforce-case-routing-service) | Trigger-handler framework, Custom Metadata-driven Service Cloud routing, bulk tests |
 
 ### Skills
 
